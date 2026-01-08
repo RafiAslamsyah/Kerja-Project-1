@@ -1,0 +1,128 @@
+/* Background gradient */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e7d30, #14532d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container form */
+.form-container {
+  background-color: #121212; /* hitam gelap */
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 360px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Judul aplikasi */
+.form-container h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 24px;
+  color: #22c55e;
+  text-align: center;
+}
+
+/* Sub-judul */
+.form-container h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+}
+
+.form-container p {
+  margin: 6px 0 20px 0;
+  font-size: 14px;
+  text-align: center;
+  color: #d4d4d8;
+}
+
+/* Label */
+label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* Input */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #222222;
+  color: #f9fafb;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+  outline: 2px solid #22c55e;
+  background-color: #1a1a1a;
+}
+
+/* Container genre */
+.genre-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+/* Tombol genre */
+.genre-btn {
+  background-color: #292929;
+  padding: 14px 0;
+  border-radius: 12px;
+  text-align: center;
+  color: #b3b3b3;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  border: 2px solid transparent;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.genre-btn:hover {
+  background-color: #22c55e;
+  color: #121212;
+}
+
+.genre-btn.active {
+  background-color: #22c55e;
+  color: #121212;
+  border-color: #22c55e;
+}
+
+/* Tombol register */
+button.register-btn {
+  background-color: #22c55e;
+  border: none;
+  border-radius: 35px;     
+  padding: 15px 0;           
+  font-weight: 700;
+  font-size: 16px;
+  width: 100%;               
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: block;            
+}
+
+button.register-btn:hover {
+  background-color: #16a34a;
+}

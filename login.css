@@ -1,0 +1,149 @@
+:root {
+    --spotify-green: #1DB954;
+    --spotify-black: #121212;
+    --spotify-dark-gray: #181818;
+    --spotify-light-gray: #282828;
+    --spotify-text: #FFFFFF;
+    --spotify-text-secondary: #B3B3B3;
+    --spotify-input-bg: #2A2A2A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Circular', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #121212 0%, #181818 100%);
+    color: var(--spotify-text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1DB954 0%, #191414 100%);
+    padding: 20px;
+}
+
+.login-card {
+    background: var(--spotify-black);
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.login-logo {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--spotify-green);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.login-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: var(--spotify-text-secondary);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--spotify-text);
+}
+
+.form-input {
+    width: 100%;
+    padding: 15px;
+    background: var(--spotify-input-bg);
+    border: 1px solid #404040;
+    border-radius: 8px;
+    color: var(--spotify-text);
+    font-size: 16px;
+    transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--spotify-green);
+}
+
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.genre-checkbox {
+    display: none;
+}
+
+.genre-label {
+    display: block;
+    padding: 12px;
+    background: var(--spotify-input-bg);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: var(--spotify-text-secondary);
+    font-weight: 500;
+}
+
+.genre-checkbox:checked + .genre-label {
+    background: var(--spotify-green);
+    color: var(--spotify-black);
+    border-color: var(--spotify-green);
+}
+
+.genre-label:hover {
+    background: #333;
+    color: var(--spotify-text);
+}
+
+.login-btn {
+    width: 100%;
+    background: var(--spotify-green);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 20px;
+}
+
+.login-btn:hover {
+    transform: scale(1.02);
+    background: #1ed760;
+}
+
+.login-error {
+    color: #f15e6c;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
